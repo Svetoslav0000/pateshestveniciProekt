@@ -1,0 +1,120 @@
+﻿<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <title>Дестинации</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: #f0f4f7;
+        }
+
+        header {
+            background: #0077cc;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .menu {
+            list-style: none;
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            padding: 0;
+        }
+
+            .menu a {
+                color: white;
+                text-decoration: none;
+            }
+
+        table {
+            width: 80%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            background: white;
+        }
+
+        th {
+            background: #0077cc;
+            color: white;
+            padding: 10px;
+        }
+
+        td {
+            padding: 10px;
+            border-bottom: 1px solid #ccc;
+        }
+
+        tr:nth-child(even) {
+            background: #ddebff;
+        }
+
+        .gallery {
+            text-align: center;
+            margin: 20px;
+        }
+
+            .gallery img {
+                width: 30%;
+                margin: 10px;
+                border-radius: 8px;
+            }
+    </style>
+
+</head>
+<body>
+
+    <header>
+        <h1>Нашите дестинации</h1>
+        <ul class="menu">
+            <li><a href="index21.html">Начало</a></li>
+            <li><a href="destinations21.html">Дестинации</a></li>
+            <li><a href="about21.html">За нас</a></li>
+            <li><a href="contacts21.html">Контакти</a></li>
+            <li><a href="gallery21.html">Галерия</a></li>
+        </ul>
+    </header>
+
+    <h2 style="text-align:center;">Популярни оферти</h2>
+
+    <ul style="width:80%; margin:auto;">
+        <li>Париж – 4 дни</li>
+        <li>Дубай – 5 дни</li>
+        <li>Малдиви – 7 дни</li>
+    </ul>
+
+    <div class="gallery">
+        <img src="paris.jpg" alt="Париж">
+        <img src="dubai.jpg" alt="Дубай">
+        <img src="maldivi.jpg" alt="Малдиви">
+    </div>
+
+    <table border="1">
+        <tr>
+            <th>Дестинация</th>
+            <th>Цена</th>
+            <th>Дни</th>
+        </tr>
+        <tr>
+            <td>Париж</td>
+            <td>€499</td>
+            <td>4</td>
+        </tr>
+        <tr>
+            <td>Дубай</td>
+            <td>€699</td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <td>Малдиви</td>
+            <td>€1299</td>
+            <td>7</td>
+        </tr>
+    </table>
+
+</body>
+</html>
